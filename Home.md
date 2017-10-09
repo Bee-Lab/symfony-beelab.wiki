@@ -14,3 +14,11 @@ Currently, it allows:
 * delete the `build.xml` file, or customize it (guide for CI coming soon)
 * replace "%customize%" with your project's repository name in `deploy.rb`, `deploy/staging.rb`,
   and `production.rb` under the `app/config` directory (for 2.8 version) or `config` directory (for 3.3 version). Of course, if you don't use Capifony for deploy, remove such files (as well as `Capfile` in the root directory)
+
+## Setup for Symfony 3.3 ## 
+
+Execute the same steps above, using `beelab/symfony-beelab:dev-sf4dir` in the first step.
+In the last step, the configuration directory is `config` instead of `app/config`.
+
+If you need translations, create a `translations` directory in the project root. Otherwise, remove the `config/packages/translations.yaml` file.
+
