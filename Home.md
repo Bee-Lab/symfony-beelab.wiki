@@ -17,7 +17,7 @@ Currently, it allows:
 
 ## Setup for Symfony 3.4 ## 
 
-Execute the same steps above, using `beelab/symfony-beelab:dev-sf4dir` in the first step.
+Execute the same steps above, but changing the command in the first step: use `composer create-project --prefer-dist --stability=dev beelab/symfony-beelab:dev-sf4dir yourDir` instead
 In the last step, the configuration directory is `config` instead of `app/config`.
 
 If you need translations, create a `translations` directory in the project root. Otherwise, remove the `config/packages/translations.yaml` file.
