@@ -10,7 +10,7 @@ Currently, it allows:
 * execute `composer create-project beelab/symfony-beelab yourDir` (where "yourDir" is the path of the directory where you want to create the project)
 * replace the content of `README.md` with your instructions for the project. This is important, since anyone should be able to be up&running on your project in (almost) zero time!
 * feel free to remove `LICENSE`, or to replace it with your license
-* replace the content of `composer.json` with your actual project name, description, authors, etc.
+* replace the content of `composer.json` and `package.json` with your actual project name, description, authors, etc.
 * replace "customize" with your project's name in relevant files. You can use the following script in terminal (assuming your project is named "myproject"): `find . -type f -exec sed -i 's/customize/myproject/g' {} \;`
 
 ## Setup for Symfony 3.4 ## 
