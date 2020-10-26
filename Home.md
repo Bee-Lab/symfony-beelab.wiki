@@ -11,8 +11,7 @@ Currently, it allows:
 * replace the content of `README.md` with your instructions for the project. This is important, since anyone should be able to be up&running on your project in (almost) zero time!
 * feel free to remove `LICENSE`, or to replace it with your license
 * replace the content of `composer.json` with your actual project name, description, authors, etc.
-* replace "%customize%" with your project's repository name in `deploy.rb`, `deploy/staging.rb`,
-  and `production.rb` under the `app/config` directory (for 2.8 version) or `config` directory (for 3.4 version). Of course, if you don't use Capifony for deploy, remove such files (as well as `Capfile` in the root directory)
+* replace "customize" with your project's name in relevant files. You can use the following script in terminal (assuming your project is named "myproject"): `find . -type f -exec sed -i 's/customize/myproject/g' {} \;`
 
 ## Setup for Symfony 3.4 ## 
 
