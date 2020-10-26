@@ -7,7 +7,7 @@ Currently, it allows:
 
 ## Setup ## 
 
-* execute `composer create-project beelab/symfony-beelab yourDir` (where "yourDir" is the path of the directory where you want to create the project)
+* execute `composer create-project beelab/symfony-beelab yourDir` (where "yourDir" is the path of the directory where you want to create the project). Alternatively, if can clone this project and then remove `.git` directory. If you want to use a specific branch, use the following example: `git clone git@github.com:Bee-Lab/symfony-beelab.git --branch garak --single-branch yourDir`
 * replace the content of `README.md` with your instructions for the project. This is important, since anyone should be able to be up&running on your project in (almost) zero time!
 * feel free to remove `LICENSE`, or to replace it with your license
 * replace the content of `composer.json` and `package.json` with your actual project name, description, authors, etc.
